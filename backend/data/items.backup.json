@@ -1,0 +1,32 @@
+[
+  {
+    "id": "2",
+    "name": "Smartphone",
+    "description": "A latest-generation smartphone with a large display and powerful camera.",
+    "price": 800
+  },
+  {
+    "id": "3",
+    "name": "Wireless Headphones",
+    "description": "Noise-cancelling wireless headphones with long battery life.",
+    "price": 200
+  },
+  {
+    "id": "4",
+    "name": "Smartwatch",
+    "description": "A smartwatch with fitness tracking and customizable watch faces.",
+    "price": 150
+  },
+  {
+    "id": "5",
+    "name": "Tablet",
+    "description": "A lightweight tablet with a sharp display, ideal for reading and browsing.",
+    "price": 300
+  },
+  {
+    "id": "6",
+    "name": "ESPL_MAC",
+    "description": "NA",
+    "price": 1234
+  }
+]
